@@ -48,8 +48,13 @@ python3 scripts/redraw.py src frames
 
 - Original frames: the RunCat parrot by Takuto Nakamura ([Kyome22](https://github.com/Kyome22)), from [RunCat365](https://github.com/runcat-dev/RunCat365) at commit [`547cf38`](https://github.com/runcat-dev/RunCat365/tree/547cf38dca68481dc2a69b53baac969c7aff3af6/RunCat/resources/parrot), Apache License 2.0.
 - Found through [rainbowflesh/runparrot](https://github.com/rainbowflesh/runparrot).
-- The design resembles the Party Parrot meme; see [Cult of the Party Parrot](https://cultofthepartyparrot.com/).
+- The design resembles the Party Parrot meme. According to [Cult of the Party Parrot's LICENSE](https://github.com/jmhobbs/cultofthepartyparrot.com/blob/main/LICENSE), the original parrot GIF is by Geiger Powell, who "has given permission for unlimited use and adaptation of the gif". No files from that project are used here.
 
 **Changes:** the original ICO frames were cropped, enlarged, redrawn and converted to PNG. See [NOTICE](NOTICE).
 
 Released under the [Apache License 2.0](LICENSE).
+
+原圖是 Takuto Nakamura（Kyome22）在 RunCat365 的鸚鵡，採 Apache License 2.0；本專案只做裁切、放大、重畫與轉檔，並以相同授權釋出。造型近似 Party Parrot 迷因，依 Cult of the Party Parrot 的 LICENSE 所述，原始 GIF 作者 Geiger Powell 允許無限制地使用與改作；本專案沒有使用該專案的檔案。
+
+This parrot is a small adaptation, not an original character, so it is not submitted to the official [Runner Gallery](https://runcat-dev.github.io/RunnerGallery/).
+這隻鸚鵡是小幅改作，不是原創角色，因此沒有投稿到官方 Runner Gallery。
