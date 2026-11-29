@@ -1,0 +1,10 @@
+runcat-neo-parrot
+
+The images in frames/ and preview.gif are modified versions of the parrot
+frames from RunCat365 (https://github.com/runcat-dev/RunCat365), commit
+547cf38dca68481dc2a69b53baac969c7aff3af6, licensed under the Apache License 2.0.
+
+Changes made: cropped, enlarged from 32x32 to 43x36, redrawn as 1-bit pixel
+art, and converted from ICO to PNG and GIF.
+
+This project is unofficial and is not affiliated with RunCat.
